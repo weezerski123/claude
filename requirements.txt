@@ -1,0 +1,5 @@
+pyautogui==0.9.54
+selenium==4.18.1
+webdriver-manager==4.0.1
+pygetwindow==0.0.9
+psutil==5.9.8

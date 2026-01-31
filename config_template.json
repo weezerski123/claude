@@ -1,0 +1,17 @@
+{
+    "vpn": {
+        "server": "vpn.example.com",
+        "username": "your_vpn_username",
+        "password": "your_vpn_password"
+    },
+    "pos": {
+        "url": "https://pos.example.com",
+        "username": "your_pos_username",
+        "password": "your_pos_password",
+        "browser": "chrome"
+    },
+    "settings": {
+        "vpn_connect_timeout": 30,
+        "pos_load_timeout": 15
+    }
+}
